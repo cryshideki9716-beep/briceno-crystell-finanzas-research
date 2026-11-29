@@ -1,0 +1,1 @@
+Copiar los cinco archivos HTML/JS a PORTAL_FINANZAS_UNIDAD_II_GITHUB_PAGES y aceptar reemplazar. No eliminar assets ni otros archivos. Abrir index.html y pulsar Ctrl+F5. Solo se cambia la presentación de la autoría; no se modifican datos ni resultados. Se conserva el enlace a Sustentación y fuentes.

@@ -1,0 +1,5 @@
+FINANZAS RESEARCH — VERSIÓN ACUMULATIVA COMPLETA
+Extraer todo el ZIP a una carpeta nueva y abrir index.html. No es necesario copiar sobre la versión antigua.
+Incluye materiales originales del portal, actualizaciones previas, producción científica propia, comparador, fichas ISIN, matriz Pearson, glosario y pantalla completa.
+Los originales y traducciones se conservan para consulta local. Antes de publicar, verificar licencias, datos personales y secretos incluso en el historial Git. Las miniaturas son primeras páginas de los artículos, no portadas verificadas de revistas. DOI y cuartiles requieren verificación independiente; no se asignan cuartiles. El notebook original no está incluido en las fuentes disponibles. Se conservan los visores de scripts previos.
+La matriz utiliza 71 primeras diferencias válidas; las regresiones emplean 70 meses. No se reestima ni cambia la base original.

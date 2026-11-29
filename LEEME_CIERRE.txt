@@ -1,0 +1,5 @@
+FINANZAS RESEARCH — ACTUALIZACIÓN DE CIERRE
+Copiar los archivos de este ZIP dentro de la carpeta del portal que ya funciona. Aceptar reemplazar index.html y dashboard.html. No borrar assets, data.js ni otros archivos. Abrir index.html desde la carpeta principal, pulsar Ctrl+F5 y elegir Sustentación y fuentes.
+Novedades: trayectoria anual calculada de los CSV originales, seis pantallas de sustentación, referencias transcritas del LaTeX y notebook de reproducción ejecutado localmente. El notebook histórico de Colab no estaba disponible; el nuevo no lo sustituye. Los DOI y cuartiles todavía requieren cotejo externo. No se incorporan acontecimientos externos no comprobados.
+Controles: SHA-256 del panel conservado, notebook ejecutado, sintaxis JavaScript comprobada. Navegación automática de Chromium bloqueada por política del entorno. Probar en Edge/Chrome: siete capítulos, filtros, animación, Excel, laboratorio, comparador, seis pantallas y referencias.
+Antes de publicar: revisar derechos de redistribución de PDF, traducciones y datos y retirar identificadores o secretos de la versión pública. Publicar solo tras verificar permisos y URL; generar QR de la URL real.
